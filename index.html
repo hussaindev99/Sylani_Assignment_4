@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ATM Machine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>ATM Machine</h1>
+
+    <!-- Signup -->
+    <div id="signupBox">
+      <h2>Signup</h2>
+      <input type="text" id="signupUser" placeholder="Create Username">
+      <input type="password" id="signupPin" placeholder="Create PIN">
+      <button onclick="signup()">Signup</button>
+      <p id="signupMsg"></p>
+    </div>
+
+    <!-- Login -->
+    <div id="loginBox" class="hidden">
+      <h2>Login</h2>
+      <input type="text" id="loginUser" placeholder="Enter Username">
+      <input type="password" id="loginPin" placeholder="Enter PIN">
+      <button onclick="login()">Login</button>
+      <p id="loginMsg"></p>
+    </div>
+
+    <!-- ATM Menu -->
+    <div id="atmBox" class="hidden">
+      <h2>ATM Menu</h2>
+      <button onclick="checkBalance()">Check Balance</button>
+      <button onclick="withdraw()">Withdraw</button>
+      <button onclick="deposit()">Deposit</button>
+      <button onclick="exitATM()">Exit</button>
+
+      <p id="output"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
